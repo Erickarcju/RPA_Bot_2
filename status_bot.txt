@@ -1,0 +1,99 @@
+2026-06-30 10:32:23 - [Empresa 218] [Nota 33260605402904002100550010013631251692366225] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-06-30 16:07:59 - [Empresa 220] [Nota 33260622189537000184550010000036601141036640] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-06-30 16:08:25 - [Empresa 220] [Nota 33260611216374000246550010000946021198931930] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-06-30 17:28:58 - [Empresa 224] [Nota 33260654061951000108550010000014081644682534] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-06-30 17:29:28 - [Empresa 224] [Nota 35260662807599000127550050000305571150156380] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-06-30 17:29:57 - [Empresa 224] [Nota 35260662807599000127550050000305581731403448] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-06-30 17:37:27 - [Empresa 224] [Nota 33260654061951000108550010000014081644682534] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-06-30 17:37:56 - [Empresa 224] [Nota 35260662807599000127550050000305571150156380] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-06-30 17:38:35 - [Empresa 224] [Nota 35260662807599000127550050000305581731403448] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-06-30 17:41:56 - [Empresa 224] [Nota 33260630440750000145550010000089311000100783] - Status: SUCESSO | Motivo: Processamento concluído e recebimento gerado.
+2026-06-30 17:42:26 - [Empresa 224] [Nota 33260660409075024680550010010470031967518488] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-06-30 17:42:30 - [Empresa 224] [Nota 33260608824171002271550010000372321468892130] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 42866
+2026-06-30 17:42:33 - [Empresa 224] [Nota 33260600074569002498550100010301621370351523] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1016
+2026-06-30 17:42:35 - [Empresa 224] [Nota 33260600074569002498550100010301631370398535] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1016
+2026-06-30 17:42:37 - [Empresa 224] [Nota 33260600074569002498550100010301641370461218] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1016
+2026-06-30 17:42:39 - [Empresa 224] [Nota 33260600074569002498550100010301661370539564] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1016
+2026-06-30 17:42:42 - [Empresa 224] [Nota 33260605424008000360550010012855761623570689] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1619
+2026-06-30 17:42:44 - [Empresa 224] [Nota 33260605424008000360550010012855911674776434] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1619
+2026-06-30 17:42:46 - [Empresa 224] [Nota 33260605424008000360550010012856081838740525] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1619
+2026-06-30 17:42:48 - [Empresa 224] [Nota 33260605424008000360550010012856091132780864] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1619
+2026-06-30 17:42:51 - [Empresa 224] [Nota 33260664451240000195550010000020831439930741] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 505052
+2026-06-30 17:42:53 - [Empresa 224] [Nota 33260643987515000482550010002459841365512838] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 389640
+2026-06-30 17:42:55 - [Empresa 224] [Nota 33260643340312000408550010003100151149326010] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 389004
+2026-06-30 17:42:57 - [Empresa 224] [Nota 33260628773189000174550010000603581679520169] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1037
+2026-06-30 17:43:00 - [Empresa 224] [Nota 33260611624355000178550010006593761240194630] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1069
+2026-06-30 17:43:02 - [Empresa 224] [Nota 33260611624355000178550010006593771332521325] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1069
+2026-06-30 17:43:04 - [Empresa 224] [Nota 33260623048790000180550010006899921220256776] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1665
+2026-06-30 17:43:06 - [Empresa 224] [Nota 33260623048790000180550010006899931134102909] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 1665
+2026-06-30 18:14:07 - [Empresa 226] [Nota 33260608824171000228550010001725471549395473] - Status: PULADA
+   └─ Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 42917
+   └─ Comparativo -> [XML/Banco Bruto]: 'N/A' | [Tela/Comprador Bruto]: 'N/A'
+2026-06-30 18:16:45 - [Empresa 230] [Nota 33260629506079000109550010000739581498578576] - Status: PULADA
+   └─ Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 0
+   └─ Comparativo -> [XML/Banco Bruto]: 'N/A' | [Tela/Comprador Bruto]: 'N/A'
+2026-06-30 18:17:15 - [Empresa 230] [Nota 33260662844262000190550010000013141501194837] - Status: NÃO FINALIZADA
+   └─ Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+   └─ Comparativo -> [XML/Banco Bruto]: 'N/A' | [Tela/Comprador Bruto]: 'N/A'
+2026-06-30 18:17:42 - [Empresa 230] [Nota 31260608080092000179550010000137581675788074] - Status: NÃO FINALIZADA
+   └─ Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+   └─ Comparativo -> [XML/Banco Bruto]: 'N/A' | [Tela/Comprador Bruto]: 'N/A'
+2026-06-30 18:19:51 - [Empresa 230] [Nota 33260608146691000148550440001470221284789033] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (12 == 12)
+   └─ Comparativo -> [XML/Banco Bruto]: '12' | [Tela/Comprador Bruto]: 'CX  12'
+2026-06-30 18:19:59 - [Empresa 230] [Nota 33260608146691000148550440001470221284789033] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (24 == 24)
+   └─ Comparativo -> [XML/Banco Bruto]: '24' | [Tela/Comprador Bruto]: 'CX  24'
+2026-06-30 18:20:08 - [Empresa 230] [Nota 33260608146691000148550440001470221284789033] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (12 == 12)
+   └─ Comparativo -> [XML/Banco Bruto]: '12' | [Tela/Comprador Bruto]: 'CX  12'
+2026-06-30 18:20:17 - [Empresa 230] [Nota 33260608146691000148550440001470221284789033] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (12 == 12)
+   └─ Comparativo -> [XML/Banco Bruto]: '12' | [Tela/Comprador Bruto]: 'CX  12'
+2026-06-30 18:20:25 - [Empresa 230] [Nota 33260608146691000148550440001470221284789033] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (1 == 12)
+   └─ Comparativo -> [XML/Banco Bruto]: '1' | [Tela/Comprador Bruto]: 'CX  12'
+2026-06-30 18:20:34 - [Empresa 230] [Nota 33260608146691000148550440001470221284789033] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (1 == 12)
+   └─ Comparativo -> [XML/Banco Bruto]: '1' | [Tela/Comprador Bruto]: 'CX  12'
+2026-06-30 18:20:43 - [Empresa 230] [Nota 33260608146691000148550440001470221284789033] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (12 == 12)
+   └─ Comparativo -> [XML/Banco Bruto]: '12' | [Tela/Comprador Bruto]: 'CX  12'
+2026-06-30 18:21:10 - [Empresa 230] [Nota 33260608146691000148550440001470221284789033] - Status: SUCESSO
+   └─ Motivo: Processamento concluído e recebimento gerado.
+   └─ Comparativo -> [XML/Banco Bruto]: 'N/A' | [Tela/Comprador Bruto]: 'N/A'
+2026-06-30 18:21:40 - [Empresa 230] [Nota 33260643987515000482550010002459871829288797] - Status: NÃO FINALIZADA
+   └─ Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+   └─ Comparativo -> [XML/Banco Bruto]: 'N/A' | [Tela/Comprador Bruto]: 'N/A'
+2026-06-30 18:22:05 - [Empresa 230] [Nota 33260605817741000183550010000466831000803334] - Status: NÃO FINALIZADA
+   └─ Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+   └─ Comparativo -> [XML/Banco Bruto]: 'N/A' | [Tela/Comprador Bruto]: 'N/A'
+2026-06-30 18:24:12 - [Empresa 230] [Nota 33260602148796000311550010000092801961636795] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (1 == 1)
+   └─ Comparativo -> [XML/Banco Bruto]: '1' | [Tela/Comprador Bruto]: 'KG  1'
+2026-06-30 18:24:21 - [Empresa 230] [Nota 33260602148796000311550010000092801961636795] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (1 == 1)
+   └─ Comparativo -> [XML/Banco Bruto]: '1' | [Tela/Comprador Bruto]: 'KG  1'
+2026-06-30 18:24:30 - [Empresa 230] [Nota 33260602148796000311550010000092801961636795] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (1 == 1)
+   └─ Comparativo -> [XML/Banco Bruto]: '1' | [Tela/Comprador Bruto]: 'KG  1'
+2026-06-30 18:24:38 - [Empresa 230] [Nota 33260602148796000311550010000092801961636795] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (1 == 1)
+   └─ Comparativo -> [XML/Banco Bruto]: '1' | [Tela/Comprador Bruto]: 'KG  1'
+2026-06-30 18:24:47 - [Empresa 230] [Nota 33260602148796000311550010000092801961636795] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (1 == 1)
+   └─ Comparativo -> [XML/Banco Bruto]: '1' | [Tela/Comprador Bruto]: 'KG  1'
+2026-06-30 18:24:56 - [Empresa 230] [Nota 33260602148796000311550010000092801961636795] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (1 == 1)
+   └─ Comparativo -> [XML/Banco Bruto]: '1' | [Tela/Comprador Bruto]: 'KG  1'
+2026-06-30 18:25:05 - [Empresa 230] [Nota 33260602148796000311550010000092801961636795] - Status: MATCH EMBALAGEM
+   └─ Motivo: Sucesso! Match numérico encontrado (1 == 1)
+   └─ Comparativo -> [XML/Banco Bruto]: '1' | [Tela/Comprador Bruto]: 'KG  1'
+2026-07-01 13:56:08 - [Empresa 230] [Nota 33260662844262000190550010000013141501194837] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-07-01 13:56:36 - [Empresa 230] [Nota 33260643987515000482550010002459871829288797] - Status: NÃO FINALIZADA | Motivo: CGO inválido (0) ou inconsistente com parâmetros de Depósito Fechado.
+2026-07-16 13:45:41 - [Empresa 230] [Nota Geral] - Status: INTERROMPIDO | Motivo: Botão CGO não localizado na tela principal.
+2026-07-16 15:06:48 - [Empresa 230] [Nota Geral] - Status: INTERROMPIDO | Motivo: Botão CGO não localizado na tela principal.
+2026-07-16 15:08:19 - [Empresa 230] [Nota Geral] - Status: INTERROMPIDO | Motivo: Botão CGO não localizado na tela principal.
+2026-07-16 15:09:50 - [Empresa 230] [Nota Geral] - Status: INTERROMPIDO | Motivo: Botão CGO não localizado na tela principal.
+2026-07-16 15:33:59 - [Empresa 230] [Nota Geral] - Status: INTERROMPIDO | Motivo: Botão CGO não localizado na tela principal.
+2026-07-16 15:34:50 - [Empresa 230] [Nota ] - Status: PULADA | Motivo: Filtro de CGO/Natureza não atendido. Fornecedor: 0

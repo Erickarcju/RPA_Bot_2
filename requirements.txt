@@ -1,0 +1,13 @@
+cx_Oracle==8.3.0
+pandas==1.4.4
+PyAutoGUI==0.9.54
+pyperclip==1.8.2
+python-dotenv==1.0.0
+pywinauto==0.6.8
+SQLAlchemy==1.4.39
+numpy
+python-telegram-bot==20.6
+openpyxl==3.1.2
+Pillow==10.1.0
+psutil==5.9.0
+opencv_python==4.8.1.78

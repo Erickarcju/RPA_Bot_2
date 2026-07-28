@@ -1,0 +1,1 @@
+python "RESOLUCAO_TELA.py"
